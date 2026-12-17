@@ -4,7 +4,7 @@ title: DAY 개인정보 처리방침 / Privacy Policy
 
 # DAY 개인정보 처리방침 / Privacy Policy
 
-시행일: 2026-12-09 (최종 수정 2026-12-10)
+시행일: 2026-12-09 (최종 수정 2026-12-17)
 
 **한국어**
 
@@ -21,6 +21,7 @@ DAY(만든 사람: geung)는 사용자의 개인정보를 수집하지 않습니
 
   캘린더 일정은 DAY 데이터베이스에 복사되거나 휴대폰 밖으로 보내지지 않습니다. (휴대폰 캘린더가 구글·iCloud 계정과 동기화되는 것은 휴대폰 설정에 따른 것이며, 개발자는 그 내용을 볼 수 없습니다.)
 - 홈 화면 위젯(Android, iPhone)은 오늘·내일 일정과 할 일 요약을 휴대폰 안의 위젯 저장 공간(iPhone은 앱 그룹 공유 공간)에만 넣어 보여 줍니다. 이 요약은 휴대폰 밖으로 나가지 않습니다.
+- Apple Watch 앱은 오늘 일정과 할 일 요약을 사용자의 iPhone에서 짝지어진 사용자 본인의 Apple Watch로만 직접 보냅니다(Apple의 기기 간 연결 기능 사용). 워치에서 할 일을 체크하면 그 표시만 다시 iPhone으로 돌아옵니다. 이 내용은 개발자나 외부 서버로 보내지지 않으며, 워치 화면과 컴플리케이션에 보여 주는 데에만 쓰입니다.
 - "데이터 백업"을 누르면 백업 파일이 만들어지고, 사용자가 고른 곳(파일 앱, 클라우드, 메일 등)으로만 보내집니다.
 - 앱을 삭제하면 휴대폰 안의 DAY 데이터가 함께 삭제됩니다(시스템 백업에 남은 사본은 그 백업 설정을 따릅니다).
 - 이 방침이 바뀌면 이 페이지에 바뀐 날짜와 함께 올립니다.
@@ -42,6 +43,7 @@ DAY (made by geung) does not collect any personal data.
 
   Calendar events are not copied into DAY's database and are never sent off the phone. (Your phone may sync its calendars with Google or iCloud according to your phone settings; the developer cannot see them.)
 - The home screen widget (Android and iPhone) keeps a summary of today's and tomorrow's schedules and to-dos only in widget storage on your phone (on iPhone, an App Group container shared by DAY and its widget). This summary never leaves your phone.
+- The Apple Watch app receives a summary of today's schedules and to-dos directly from your iPhone, only on your own paired Apple Watch (using Apple's device-to-device connection). When you check off a to-do on the watch, only that change is sent back to your iPhone. This data is never sent to the developer or any server and is used only to show it on the watch and its complications.
 - "Back up data" creates a backup file and sends it only where you choose (Files, cloud storage, mail, etc.).
 - Deleting the app deletes DAY's data on the phone (copies in a system backup follow that backup's settings).
 - If this policy changes, the new version will be posted on this page with its date.
